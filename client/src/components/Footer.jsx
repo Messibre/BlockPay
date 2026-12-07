@@ -37,13 +37,19 @@ export default function Footer() {
             <ul className={styles.links}>
               <li><a href="#" target="_blank" rel="noreferrer">Twitter</a></li>
               <li><a href="#" target="_blank" rel="noreferrer">Discord</a></li>
-              <li><a href="#" target="_blank" rel="noreferrer">GitHub</a></li>
+              <li><a href="https://github.com/Messibre/BlockPay" target="_blank" rel="noopener noreferrer">GitHub</a></li>
             </ul>
           </div>
         </div>
 
         <div className={styles.bottom}>
-          <p>&copy; {new Date().getFullYear()} BlockPay. All rights reserved.</p>
+          <p>
+            &copy; {new Date().getFullYear()} BlockPay. Built by{" "}
+            <a href="https://github.com/Messibre" target="_blank" rel="noopener noreferrer author">
+              Meseret Birhanu (MessiBre)
+            </a>{" "}
+            and Nigus. All rights reserved.
+          </p>
           <div className={styles.legal}>
             {/* Additional bottom links if needed */}
           </div>

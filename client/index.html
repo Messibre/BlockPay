@@ -1,27 +1,173 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/logo.png" />
-    <link rel="apple-touch-icon" href="/logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0a0a0a" />
-    <meta name="description" content="BlockPay - Secure, transparent freelance payments on Cardano blockchain with escrow smart contracts. Connect your wallet, post jobs, and get paid instantly." />
-    <meta name="keywords" content="BlockPay, Cardano, freelance, escrow, blockchain, smart contracts, ADA, cryptocurrency, decentralized" />
-    <meta property="og:title" content="BlockPay - Decentralized Freelance Escrow" />
-    <meta property="og:description" content="Secure freelance payments on Cardano blockchain with smart contract escrow." />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <title>BlockPay - Decentralized Freelance Escrow on Cardano | MessiBre</title>
+    <meta name="description" content="BlockPay is a decentralized freelance escrow platform on Cardano. Post jobs, hire freelancers and get paid in ADA through secure smart contract escrow. Built by Meseret Birhanu and Nigus (MessiBre)." />
+    <meta name="keywords" content="BlockPay, MessiBre, Meseret Birhanu, Nigus, Cardano, ADA, freelance escrow, blockchain escrow, smart contract escrow, decentralized freelance marketplace, crypto payments, Plutus, Aiken, web3 freelance, Cardano wallet, secure freelance payments" />
+    <meta name="author" content="Meseret Birhanu, Nigus (MessiBre)" />
+    <meta name="creator" content="MessiBre" />
+    <meta name="publisher" content="BlockPay" />
+    <meta name="application-name" content="BlockPay" />
+    <meta name="generator" content="Vite + React" />
+    <meta name="category" content="Finance, Blockchain, Freelance" />
+    <meta name="rating" content="general" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta name="format-detection" content="telephone=no" />
+
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+
+    <link rel="canonical" href="https://block-pay-six.vercel.app/" />
+    <link rel="alternate" hreflang="en" href="https://block-pay-six.vercel.app/" />
+    <link rel="alternate" hreflang="x-default" href="https://block-pay-six.vercel.app/" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="author" href="/humans.txt" />
+    <link rel="alternate" type="text/plain" title="LLM-readable summary" href="/llms.txt" />
+
+    <meta name="theme-color" content="#001f3f" />
+    <meta name="color-scheme" content="dark light" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <meta property="og:site_name" content="BlockPay" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
-    <meta property="og:image" content="/logo.png" />
+    <meta property="og:url" content="https://block-pay-six.vercel.app/" />
+    <meta property="og:title" content="BlockPay - Decentralized Freelance Escrow on Cardano" />
+    <meta property="og:description" content="Secure ADA payments for freelancers and clients with smart contract escrow on Cardano. Built by Meseret Birhanu and Nigus (MessiBre)." />
+    <meta property="og:image" content="https://block-pay-six.vercel.app/og-image.png" />
+    <meta property="og:image:secure_url" content="https://block-pay-six.vercel.app/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="BlockPay logo: a shield with a padlock, with the text Decentralized Freelance Escrow" />
+
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="BlockPay - Decentralized Freelance Escrow" />
-    <meta name="twitter:description" content="Secure freelance payments on Cardano blockchain with smart contract escrow." />
-    <title>BlockPay - Decentralized Freelance Escrow on Cardano</title>
+    <meta name="twitter:title" content="BlockPay - Decentralized Freelance Escrow on Cardano" />
+    <meta name="twitter:description" content="Secure ADA payments for freelancers and clients with smart contract escrow on Cardano." />
+    <meta name="twitter:image" content="https://block-pay-six.vercel.app/og-image.png" />
+    <meta name="twitter:image:alt" content="BlockPay logo: a shield with a padlock, with the text Decentralized Freelance Escrow" />
+
+    <!--
+      Google Search Console verification (optional, HTML tag method).
+      Replace the content value with the token Google gives you, then uncomment.
+      <meta name="google-site-verification" content="YOUR_TOKEN_HERE" />
+      <meta name="msvalidate.01" content="YOUR_BING_TOKEN_HERE" />
+    -->
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://block-pay-six.vercel.app/#organization",
+            "name": "BlockPay",
+            "alternateName": ["MessiBre", "BlockPay by MessiBre"],
+            "url": "https://block-pay-six.vercel.app/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://block-pay-six.vercel.app/icon-512.png",
+              "width": 512,
+              "height": 512
+            },
+            "image": "https://block-pay-six.vercel.app/og-image.png",
+            "description": "BlockPay is a decentralized freelance escrow platform on the Cardano blockchain.",
+            "founder": [
+              { "@id": "https://block-pay-six.vercel.app/#meseret-birhanu" },
+              { "@id": "https://block-pay-six.vercel.app/#nigus" }
+            ],
+            "sameAs": ["https://github.com/Messibre/BlockPay", "https://github.com/Messibre"]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://block-pay-six.vercel.app/#meseret-birhanu",
+            "name": "Meseret Birhanu",
+            "alternateName": "MessiBre",
+            "url": "https://github.com/Messibre",
+            "jobTitle": "Co-founder and Developer",
+            "worksFor": { "@id": "https://block-pay-six.vercel.app/#organization" },
+            "sameAs": ["https://github.com/Messibre"]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://block-pay-six.vercel.app/#nigus",
+            "name": "Nigus",
+            "jobTitle": "Co-founder and Developer",
+            "worksFor": { "@id": "https://block-pay-six.vercel.app/#organization" }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://block-pay-six.vercel.app/#website",
+            "url": "https://block-pay-six.vercel.app/",
+            "name": "BlockPay",
+            "alternateName": "BlockPay by MessiBre",
+            "description": "Decentralized freelance escrow on Cardano.",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://block-pay-six.vercel.app/#organization" }
+          },
+          {
+            "@type": "WebApplication",
+            "@id": "https://block-pay-six.vercel.app/#app",
+            "name": "BlockPay",
+            "url": "https://block-pay-six.vercel.app/",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Any (web browser)",
+            "browserRequirements": "Requires JavaScript and a Cardano wallet extension",
+            "description": "Post freelance jobs, hire talent and release ADA payments through Cardano smart contract escrow.",
+            "image": "https://block-pay-six.vercel.app/og-image.png",
+            "inLanguage": "en",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "author": [
+              { "@id": "https://block-pay-six.vercel.app/#meseret-birhanu" },
+              { "@id": "https://block-pay-six.vercel.app/#nigus" }
+            ],
+            "publisher": { "@id": "https://block-pay-six.vercel.app/#organization" },
+            "featureList": [
+              "Smart contract escrow on Cardano",
+              "Pay and get paid in ADA",
+              "Post jobs and receive proposals",
+              "Milestone-based contracts",
+              "Wallet-based identity"
+            ]
+          }
+        ]
+      }
+    </script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
   </head>
   <body>
     <div id="root"></div>
+    <noscript>
+      <main>
+        <h1>BlockPay - Decentralized Freelance Escrow on Cardano</h1>
+        <p>
+          BlockPay is a freelance marketplace where payments are protected by Cardano smart contract escrow.
+          Clients lock ADA in escrow, freelancers deliver the work, and funds are released on approval.
+          BlockPay was created by Meseret Birhanu and Nigus (MessiBre).
+        </p>
+        <nav aria-label="Primary">
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/jobs">Browse freelance jobs</a></li>
+            <li><a href="/register">Create an account</a></li>
+            <li><a href="/login">Log in</a></li>
+          </ul>
+        </nav>
+        <p>JavaScript and a Cardano wallet are required to use the application.</p>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
