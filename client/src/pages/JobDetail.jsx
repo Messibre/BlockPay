@@ -7,6 +7,7 @@ import LoadingSpinner from "../components/LoadingSpinner.jsx";
 import BackButton from "../components/BackButton.jsx";
 import Breadcrumbs from "../components/Breadcrumbs.jsx";
 import api from "../services/api.js";
+import useSeo from "../seo/useSeo.js";
 import styles from "./JobDetail.module.css";
 
 export default function JobDetail() {
@@ -20,6 +21,18 @@ export default function JobDetail() {
   } = useQuery({
     queryKey: ["job", id],
     queryFn: () => api.getJob(id),
+  });
+
+  useSeo({
+    title: job?.title ? `${job.title} | Freelance Job on BlockPay` : "Freelance Job | BlockPay",
+    description:
+      job?.description ||
+      "View this freelance job on BlockPay and submit a proposal. Payments are protected by Cardano smart contract escrow.",
+    path: `/jobs/${id}`,
+    robots:
+      !isLoading && (error || !job)
+        ? "noindex, follow"
+        : "index, follow, max-image-preview:large, max-snippet:-1",
   });
 
   if (isLoading) {

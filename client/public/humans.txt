@@ -1,0 +1,16 @@
+/* TEAM */
+Founder / Developer: Meseret Birhanu Nigus (also known as Meseret Birhanu, MessiBre)
+GitHub: https://github.com/Messibre
+Twitter: https://twitter.com/MessiBre21
+LinkedIn: https://www.linkedin.com/in/meseret-birhanu-nigus
+Portfolio: https://meseretportfolio.vercel.app
+Blog: https://meseret-birhanu.vercel.app
+
+/* PROJECT */
+Name: BlockPay
+Site: https://block-pay-six.vercel.app
+Source: https://github.com/Messibre/BlockPay
+Description: Decentralized freelance escrow on Cardano
+
+/* TECHNOLOGY */
+React, Vite, Cardano, Plutus, Mesh SDK, Node.js, Vercel

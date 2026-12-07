@@ -13,6 +13,11 @@
     }
   ],
   "routes": [
+    {
+      "src": "^/api/(.*)",
+      "headers": { "X-Robots-Tag": "noindex, nofollow" },
+      "continue": true
+    },
     { "src": "^/api/(.*)", "dest": "/backend/api/catchall.js" },
     { "src": "^/(.*\\..*)$", "dest": "/client/$1" },
     { "src": "^/(.*)$", "dest": "/client/index.html" }

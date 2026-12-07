@@ -35,15 +35,32 @@ export default function Footer() {
           <div className={styles.section}>
             <h4>Connect</h4>
             <ul className={styles.links}>
-              <li><a href="#" target="_blank" rel="noreferrer">Twitter</a></li>
-              <li><a href="#" target="_blank" rel="noreferrer">Discord</a></li>
-              <li><a href="#" target="_blank" rel="noreferrer">GitHub</a></li>
+              <li><a href="https://twitter.com/MessiBre21" target="_blank" rel="noopener noreferrer me">Twitter</a></li>
+              <li><a href="https://www.linkedin.com/in/meseret-birhanu-nigus" target="_blank" rel="noopener noreferrer me">LinkedIn</a></li>
+              <li><a href="https://github.com/Messibre/BlockPay" target="_blank" rel="noopener noreferrer">GitHub</a></li>
             </ul>
           </div>
         </div>
 
         <div className={styles.bottom}>
-          <p>&copy; {new Date().getFullYear()} BlockPay. All rights reserved.</p>
+          <p>
+            &copy; {new Date().getFullYear()} BlockPay. Built by{" "}
+            <a href="https://github.com/Messibre" target="_blank" rel="noopener noreferrer author me">
+              Meseret Birhanu Nigus (MessiBre)
+            </a>
+            . All rights reserved.
+          </p>
+          <p>
+            <a href="https://github.com/Messibre" target="_blank" rel="noopener noreferrer me">GitHub</a>
+            {" · "}
+            <a href="https://twitter.com/MessiBre21" target="_blank" rel="noopener noreferrer me">Twitter</a>
+            {" · "}
+            <a href="https://www.linkedin.com/in/meseret-birhanu-nigus" target="_blank" rel="noopener noreferrer me">LinkedIn</a>
+            {" · "}
+            <a href="https://meseretportfolio.vercel.app" target="_blank" rel="noopener noreferrer me">Portfolio</a>
+            {" · "}
+            <a href="https://meseret-birhanu.vercel.app" target="_blank" rel="noopener noreferrer me">Blog</a>
+          </p>
           <div className={styles.legal}>
             {/* Additional bottom links if needed */}
           </div>

@@ -19,11 +19,13 @@ import Register from "./pages/Register.jsx";
 import Freelancers from "./pages/Freelancers.jsx";
 import Payments from "./pages/Payments.jsx";
 import NotFound from "./pages/NotFound.jsx";
+import RouteSeo from "./seo/RouteSeo.jsx";
 import "./styles.css";
 
 function App() {
   return (
     <ErrorBoundary>
+      <RouteSeo />
       <Layout>
         <Routes>
           <Route path="/" element={<Home />} />
