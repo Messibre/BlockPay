@@ -3,7 +3,7 @@ export const SITE_NAME = "BlockPay";
 export const DEFAULT_IMAGE = `${SITE_URL}/og-image.png`;
 
 export const DEFAULT_KEYWORDS =
-  "BlockPay, MessiBre, Meseret Birhanu, Nigus, Cardano, ADA, freelance escrow, blockchain escrow, smart contract escrow, decentralized freelance marketplace, crypto payments, web3 freelance, Cardano wallet";
+  "BlockPay, MessiBre, MessiBre21, Meseret Birhanu, Meseret Birhanu Nigus, Cardano, ADA, freelance escrow, blockchain escrow, smart contract escrow, decentralized freelance marketplace, crypto payments, web3 freelance, Cardano wallet";
 
 const PRIVATE = { robots: "noindex, nofollow, noarchive" };
 
@@ -11,7 +11,7 @@ export const STATIC_ROUTES = {
   "/": {
     title: "BlockPay - Decentralized Freelance Escrow on Cardano | MessiBre",
     description:
-      "BlockPay is a decentralized freelance escrow platform on Cardano. Post jobs, hire freelancers and get paid in ADA through secure smart contract escrow. Built by Meseret Birhanu and Nigus (MessiBre).",
+      "BlockPay is a decentralized freelance escrow platform on Cardano. Post jobs, hire freelancers and get paid in ADA through secure smart contract escrow. Built by Meseret Birhanu Nigus (MessiBre).",
   },
   "/jobs": {
     title: "Browse Freelance Jobs Paid in ADA | BlockPay",

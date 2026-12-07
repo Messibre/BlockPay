@@ -1,7 +1,10 @@
 /* TEAM */
-Founder / Developer: Meseret Birhanu (MessiBre)
+Founder / Developer: Meseret Birhanu Nigus (also known as Meseret Birhanu, MessiBre)
 GitHub: https://github.com/Messibre
-Founder / Developer: Nigus
+Twitter: https://twitter.com/MessiBre21
+LinkedIn: https://www.linkedin.com/in/meseret-birhanu-nigus
+Portfolio: https://meseretportfolio.vercel.app
+Blog: https://meseret-birhanu.vercel.app
 
 /* PROJECT */
 Name: BlockPay

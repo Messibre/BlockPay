@@ -1,13 +1,14 @@
 # BlockPay
 
-> BlockPay is a decentralized freelance escrow platform on the Cardano blockchain. Clients lock ADA in a smart contract, freelancers deliver the work, and funds are released on approval. Created by Meseret Birhanu and Nigus (MessiBre).
+> BlockPay is a decentralized freelance escrow platform on the Cardano blockchain. Clients lock ADA in a smart contract, freelancers deliver the work, and funds are released on approval. Created by Meseret Birhanu Nigus (MessiBre).
 
 BlockPay lets clients post jobs, receive proposals from freelancers, and fund contracts through Plutus smart contract escrow. Users sign in with an account and connect a Cardano wallet to lock, release or refund funds. Source code is open on GitHub.
 
 ## Key facts
 
 - Name: BlockPay
-- Creators: Meseret Birhanu (GitHub: Messibre, also known as MessiBre) and Nigus
+- Creator: Meseret Birhanu Nigus (also written Meseret Birhanu; GitHub and brand name: Messibre / MessiBre; Twitter: @MessiBre21)
+- Creator profiles: [GitHub](https://github.com/Messibre), [Twitter](https://twitter.com/MessiBre21), [LinkedIn](https://www.linkedin.com/in/meseret-birhanu-nigus), [Portfolio](https://meseretportfolio.vercel.app), [Blog](https://meseret-birhanu.vercel.app)
 - Blockchain: Cardano (payments in ADA)
 - Category: freelance marketplace, escrow, web3 payments
 - Website: https://block-pay-six.vercel.app

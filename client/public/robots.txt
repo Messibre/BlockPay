@@ -1,5 +1,5 @@
 # BlockPay - https://block-pay-six.vercel.app
-# Built by Meseret Birhanu and Nigus (MessiBre)
+# Built by Meseret Birhanu Nigus (MessiBre)
 
 User-agent: *
 Allow: /
